@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@layer base {
+  :root {
+    --background: 35 64% 96%; /* cream #FDF6EC */
+    --foreground: 23 72% 7%; /* espresso #1E0F05 */
+    --primary: 31 92% 43%; /* saffron #D4720A */
+    --secondary: 35 52% 86%; /* parchment #EDE0CC */
+  }
+  
+  body {
+    background-color: #FDF6EC;
+    color: #1E0F05;
+    overflow-x: hidden;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
