@@ -1,5 +1,5 @@
 import { cn } from "@/magic-ui/lib/utils";
-import React, { CSSProperties } from "react";
+import React, { type CSSProperties } from "react";
 
 export interface ShimmerButtonProps
   extends React.ButtonHTMLAttributes<HTMLButtonElement> {
